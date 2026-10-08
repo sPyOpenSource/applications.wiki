@@ -1,0 +1,1 @@
+The first application you can write with this JavaOS.
