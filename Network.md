@@ -1,1 +1,1 @@
-Basis Ping functionality.
+Basis Ping functionality. Simple webserver.
