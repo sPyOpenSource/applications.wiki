@@ -1,1 +1,1 @@
-A basis Fat32 filesystem. Read and write files.
+We have build a basis Fat32 filesystem. You can Read and write files to this filesystem.
