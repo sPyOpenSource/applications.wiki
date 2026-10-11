@@ -1,1 +1,1 @@
-Your first application on this JavaOS.
+Your first app on this JavaOS.
