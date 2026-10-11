@@ -1,1 +1,1 @@
-Basis Ping functionality. Simple webserver.
+We are going to use Ping to test the Network functionality. We are going to build a Simple webserver on this OS.
