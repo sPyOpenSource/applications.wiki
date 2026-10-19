@@ -4,17 +4,17 @@ EP01 — Full Script: What is Java? Install JDK & Write Hello World
 
 Target length: 12:00 Companion code: ep01-hello-world/HelloWorld.java
 
-[0:00] HOOK (30s)
+#[0:00] HOOK (30s)
 
 "Java runs on 3 billion devices. Your Android phone, your bank's servers, Minecraft. Today you'll write your first Java program — and by the end of this series, you'll build a real app. Let's go."
 [Show quick montage: Android app, bank terminal, Minecraft, IntelliJ.]
 
-[0:30] INTRO (10s)
+#[0:30] INTRO (10s)
 
 "Welcome to Java from Zero to Hero. I'm [name]. Episode 1. Let's start."
 [Title card: "Java #1 — What is Java?"]
 
-[0:45] WHAT IS JAVA (2 min)
+#[0:45] WHAT IS JAVA (2 min)
 
 Visual: diagram with three boxes: Source code (.java) → Compiler (javac) → Bytecode (.class) → JVM → Machine code.
 
