@@ -1,6 +1,6 @@
 Your first app on this JavaOS.
 
-EP01 — Full Script: What is Java? Install JDK & Write Hello World
+EP01 — Full Script: What is Java? Write Hello World
 
 Target length: 12:00 Companion code: ep01-hello-world/HelloWorld.java
 
@@ -8,7 +8,7 @@ Target length: 12:00 Companion code: ep01-hello-world/HelloWorld.java
 =================
 
 "Java runs on 3 billion devices. Your Android phone, your bank's servers, Minecraft. Today you'll write your first Java program — and by the end of this series, you'll build a real app. Let's go."
-[Show quick montage: Android app, bank terminal, Minecraft, IntelliJ.]
+[Show quick montage: Android app, bank terminal, Minecraft, NetBean.]
 
 [0:30] INTRO (10s)
 ==================
@@ -19,7 +19,7 @@ Target length: 12:00 Companion code: ep01-hello-world/HelloWorld.java
 [0:45] WHAT IS JAVA (2 min)
 ===========================
 
-Visual: diagram with three boxes: Source code (.java) → Compiler (javac) → Bytecode (.class) → JVM → Machine code.
+Visual: diagram with three boxes: Source code (.java) → Compiler (javac) → Bytecode (.class) → Compiler → Machine code.
 
 Narration:
 
@@ -31,7 +31,9 @@ JRE (Java Runtime Environment) — to run Java apps.
 JVM — the engine that executes bytecode.
 "Install the JDK — it includes everything."
 "Why Java? Write once, run anywhere. Huge ecosystem. Great for backend, Android, enterprise."
+
 [2:45] INSTALL JDK (2.5 min)
+============================
 
 Screen: browser → adoptium.net (Temurin).
 
@@ -53,7 +55,9 @@ Launch → "New Project".
 Name: HelloWorld, Language: Java, JDK: Temurin 21, Build system: IntelliJ (no Maven yet).
 Create.
 "IntelliJ is the most popular Java IDE. Community edition is free and enough for this whole series."
+
 [7:15] FIRST PROGRAM (2 min)
+============================
 
 Screen: editor. Type slowly, explain each line.
 
@@ -71,7 +75,9 @@ Semicolon ends a statement.
 Run with green play button. Show console output: Hello, World!
 
 "Change the text. Run again. You just programmed."
+
 [9:15] RECAP (1 min)
+====================
 
 Bullet recap on screen:
 
@@ -79,10 +85,14 @@ Java → bytecode → JVM → anywhere.
 JDK to develop, JRE to run.
 main method is the entry point.
 System.out.println prints.
+
 [10:15] HOMEWORK (30s)
+======================
 
 "Install JDK + IntelliJ on your machine. Create a project and print your name and today's date. Drop a screenshot in the comments — I'll reply to the first 50."
+
 [10:45] OUTRO (15s)
+===================
 
 "Next episode: variables and data types — how Java stores information. Subscribe so you don't miss it. See you Tuesday."
 [End screen: subscribe button + next video card + socials.]
