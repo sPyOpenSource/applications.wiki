@@ -39,7 +39,7 @@ Screen: browser → adoptium.net (Temurin).
 
 Steps (show on screen, narrate):
 
-Go to adoptium.net → Temurin 21 (LTS).
+Go to openjdk.org → 25 (LTS).
 Download for your OS (Windows .msi / macOS .pkg).
 Run installer, keep defaults.
 Verify: open terminal → java -version and javac -version.
