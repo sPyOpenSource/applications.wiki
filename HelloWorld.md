@@ -26,9 +26,10 @@ Narration:
 "Java is a high-level, object-oriented programming language. You write code in .java files. The compiler javac turns it into bytecode — a .class file. That bytecode runs on the Java Virtual Machine (JVM), which translates it to your computer's native instructions."
 "Three pieces to know:"
 
-JDK (Java Development Kit) — tools to develop: compiler, debugger.
-JRE (Java Runtime Environment) — to run Java apps.
-JVM — the engine that executes bytecode.
+* JDK (Java Development Kit) — tools to develop: compiler, debugger.
+* JRE (Java Runtime Environment) — to run Java apps.
+* JVM — the engine that executes bytecode.
+
 "Install the JDK — it includes everything."
 "Why Java? Write once, run anywhere. Huge ecosystem. Great for backend, Android, enterprise."
 
