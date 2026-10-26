@@ -94,7 +94,7 @@ System.out.println prints.
 [10:15] HOMEWORK (30s)
 ======================
 
-"Install JDK + IntelliJ on your machine. Create a project and print your name and today's date. Drop a screenshot in the comments — I'll reply to the first 50."
+"Install JDK + Netbeans on your machine. Create a project and print your name and today's date. Drop a screenshot in the comments — I'll reply to the first 50."
 
 [10:45] OUTRO (15s)
 ===================
