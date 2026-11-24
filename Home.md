@@ -4,7 +4,8 @@ You can download a demo cd
 [here](https://github.com/sPyOpenSource/compiler/raw/master/ISOTest6.iso). We are going through 3 parts: HelloWorld, Networking and File system. 
 
 * APP: the test application. 
-* FS: filesystem. HCI: human computer interface. 
+* FS: filesystem. 
+* HCI: human computer interface. 
 * NET: network layer. 
 * ifOS: jdk interfaces. 
 * wm: windows manager. 
