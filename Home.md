@@ -11,7 +11,6 @@ You can download a demo cd
 * wm: windows manager. 
 * COC: clash of clans game. 
 * JavaRA: red alert. 
-* Simulator: java 
-* simulator. 
+* Simulator: java simulator. 
 * prime factor.
 * assets: all images and sound. 
